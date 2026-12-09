@@ -1,20 +1,20 @@
 {
-  "name": "mleap",
-  "package": "mleap",
-  "version": "1.0.0",
-  "title": "مكتبة mleap — مكتبة mleap للغة APL للغة APL",
-  "description": "مكتبة mleap للغة APL. كلمات عربية للغة APL تلف حزمة mleap.",
-  "entry": "mleap_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mleap"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mleap"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mleap"
+ "name": "mleap",
+ "package": "mleap",
+ "version": "1.0.0",
+ "title": "مكتبة mleap للغة APL",
+ "description": "مكتبة mleap للغة APL. كلمات عربية للغة APL تلف حزمة mleap.",
+ "entry": "mleap_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mleap"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mleap"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mleap"
 }
